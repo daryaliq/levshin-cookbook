@@ -120,7 +120,7 @@ def collect_recipes(root, table_type, url):
                 category = None
 
             elif title.lower() not in ['стол в мясоед', 'стол постный', 'содержащая']:
-                category = title.capitalize()
+                category = title
 
         elif element.name == 'p' and current is not None:
             current['recipe_text'] += clean_text(element) + '\n\n'
